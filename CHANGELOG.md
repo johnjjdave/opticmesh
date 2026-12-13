@@ -2,6 +2,17 @@
 
 User-facing features, improvements, fixes and compatibility notes for each release.
 
+## [0.9.3] - 2026-12-14
+
+**Windows x64 · Beta**
+
+- **Grayscale & Gamma** adds adjustable grayscale steps, continuous gray and RGB ramps, near-black and near-white clipping tests, gamma comparison, visual matching and dithering.
+- **Pixel Map → Tools → Color depth** switches between 8 and 16 bpc. Export 16-bit PNGs or send patterns directly through the updated OpticMesh Map FFGL source. For high-precision playback, select 16 bpc in Resolume’s composition settings.
+- Input and Output Map previews use 16-bit floating point at 16 bpc. Visible precision depends on your display chain. Spout and NDI remain 8 bpc.
+- **FBX scene export** preserves nested groups, mesh names, placement, UVs and embedded screen textures. GLB and glTF exports improve placement of mirrored parts in Cinema 4D. OBJ exports keep repeated mesh names separate.
+
+Close OpticMesh and Resolume before installing so the installer can update the FFGL plugin. The Windows installer is unsigned. Verify the download with **SHA256SUMS.txt**. Open **Guide** inside OpticMesh for instructions.
+
 ## [0.9.2] - 2026-09-27
 
 **Beta preview for Windows.** Changes since v0.9.1:

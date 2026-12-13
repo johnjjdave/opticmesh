@@ -32,3 +32,9 @@ The three optimized HDRI reflection environments are derived from Greyscalegoril
 3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2025. All rights reserved.
 
 The Windows camera adapter is compiled against the separately obtained 3DxWare SDK. The SDK sources and headers are not distributed with OpticMesh. The navigation runtime is supplied by the user's installed 3DxWare driver and is not included in the installer. This technology is subject to 3Dconnexion's SDK license, not OpticMesh's application licence.
+
+## FBX export
+
+The Windows FBX export helper includes Autodesk FBX SDK 2020.3.11, with libxml2 and zlib, and cgltf 1.15 (MIT). Their notices are included under resources/licenses. The SDK development headers and libraries are not shipped.
+
+This software contains Autodesk® FBX® code developed by Autodesk, Inc. Copyright 2019 Autodesk, Inc. All rights, reserved. Such code is provided “as is” and Autodesk, Inc. disclaims any and all warranties, whether express or implied, including without limitation the implied warranties of merchantability, fitness for a particular purpose or non-infringement of third party rights. In no event shall Autodesk, Inc. be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of such code.

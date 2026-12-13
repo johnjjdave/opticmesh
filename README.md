@@ -8,9 +8,9 @@
 
 OpticMesh is a free companion for visual artists, LED technicians and production designers. Turn a Resolume Advanced Output map into physically sized LED surfaces, place them within an imported stage design, and preview patterns or live visuals from your chosen camera angle. Prepare branded A3 technical plots from that verified layout, with coordinates, dimensions, panel specifications and scene views. Patterns remains a supporting mode for calibration and content checks.
 
-**Latest: v0.9.2 Beta · Windows x64**
+**Latest: v0.9.3 Beta · Windows x64**
 
-[Download v0.9.2 Beta](https://github.com/johnjjdave/opticmesh/releases/tag/v0.9.2) · [Changelog](CHANGELOG.md)
+[Download v0.9.3 Beta](https://github.com/johnjjdave/opticmesh/releases/tag/v0.9.3) · [Changelog](CHANGELOG.md)
 
 ![OpticMesh 0.9.1 Stable: 3D workspace with an imported stage, LED test patterns and the scene hierarchy](docs/images/opticmesh-workspace-091.png)
 
@@ -30,6 +30,7 @@ Import **Resolume Advanced Output XML** to inspect the input composition and eac
 
 Export input/output maps or selected slices as PNGs. Link an XML preset for automatic refresh and send generated content through NDI or Spout.
 
+- **Grayscale & Gamma** includes gray and RGB ramps, clipping, steps, gamma matching and dithering. Choose 8 or 16 bpc for Pixel Map PNGs and FFGL.
 - **OpticMesh Map for Resolume:** the included FFGL source receives Pixel Map updates on the same computer without a continuous Spout or NDI stream. It keeps showing the map while you work in other modes and retains the last image after OpticMesh closes.
 - **After Effects:** export a project builder with one editable composition per slice, linked into the full input map and per-screen input/output compositions.
 - **TouchDesigner:** export a starter project with direct TOP inputs for the full map and individual slices, linked map outputs, and Spout/NDI switches.
@@ -46,7 +47,7 @@ Build a physically scaled preview from your Resolume slices and add an imported 
 - **Camera views:** Perspective, Top, Right, Front and four-pane All Views, with Fit Scene and Focus Selection. Camera positions are retained when switching workspaces.
 - **3Dconnexion SpaceMouse:** navigate the main 3D viewport alongside the regular mouse. Object mode uses the selected model, group or slice as its rotation reference. Requires the 3DxWare Windows driver.
 - **Live sources:** patterns, video devices, NDI and Spout, with scene-wide or per-slice routing. Adjust brightness, gamma, contrast and highlight protection directly in the Source panel. Native NDI/Spout I/O requires Windows.
-- **Scene exports:** GLB, glTF, OBJ, MVR mesh packages, STL and USDZ. Preservation of hierarchy, materials and units depends on the format.
+- **Scene exports:** FBX, GLB, glTF, OBJ, MVR mesh packages, STL and USDZ. Preservation of hierarchy, materials and units depends on the format.
 
 ### Technical Plots — prepare the handover
 
@@ -76,7 +77,7 @@ The Windows app maintains startup and recovery saves. Use **File → Open Recent
 
 ## Getting started
 
-1. Install [OpticMesh 0.9.2 Beta for Windows](https://github.com/johnjjdave/opticmesh/releases/tag/v0.9.2).
+1. Install [OpticMesh 0.9.3 Beta for Windows](https://github.com/johnjjdave/opticmesh/releases/tag/v0.9.3).
 2. Create a pattern or import a Resolume Advanced Output XML file in **Pixel Map**.
 3. Set your LED product's pixel pitch and check its physical dimensions.
 4. Switch to **3D**, import stage geometry if needed, and position your screens.
@@ -108,7 +109,7 @@ Documents\OpticMesh\
 
 ## Compatibility and scope
 
-- v0.9.2 is the latest Windows Beta. Keep a separate copy of projects you need to reopen in older versions; Technical Plots requires v0.9.0 or later.
+- v0.9.3 is the latest Windows Beta. Keep a separate copy of projects you need to reopen in older versions; Technical Plots requires v0.9.0 or later.
 - Imported models are static geometry. Fixture lighting simulation, animation playback, polygon reduction are not included in this release.
 - Import units and format capabilities matter. OBJ and STL require a source-unit choice; MVR uses its defined units. Review the manual before exchanging files with another application.
 - 3D NDI/Spout output is 1920 × 1080, targeting 30 fps; achievable performance depends on the scene, sources and system. PNG exports retain their configured native resolution.
